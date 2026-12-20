@@ -459,53 +459,56 @@ export function useHomeAnimations(
           }
         }
 
-        const pixels = gsap.utils.toArray<HTMLElement>(
-          dissolveSection.querySelectorAll(".dissolve-pixel")
-        );
+        if (dissolveSection) {
+          const pixels = gsap.utils.toArray<HTMLElement>(
+            dissolveSection.querySelectorAll(".dissolve-pixel")
+          );
 
-        if (pixels.length > 0) {
-          const shuffledPixels = gsap.utils.shuffle([...pixels]);
-          const revealPixels = shuffledPixels;
-          const dissolvePixels = shuffledPixels.slice(0, 90);
+          if (pixels.length > 0) {
+            const shuffledPixels = gsap.utils.shuffle([...pixels]);
+            const revealPixels = shuffledPixels;
+            const dissolvePixels = shuffledPixels.slice(0, 90);
 
-          gsap.set(pixels, {
-            scale: 0,
-            autoAlpha: 0,
-            transformOrigin: "center center",
-          });
+            gsap.set(pixels, {
+              scale: 0,
+              autoAlpha: 0,
+              transformOrigin: "center center",
+            });
 
-          dissolveTimeline = gsap.timeline({
-            scrollTrigger: {
-              trigger: dissolveSection,
-              start: "top top",
-              end: "bottom bottom",
-              scrub: 1,
-              invalidateOnRefresh: true,
-            },
-          });
+            dissolveTimeline = gsap.timeline({
+              scrollTrigger: {
+                trigger: dissolveSection,
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 1,
+                invalidateOnRefresh: true,
+              },
+            });
 
-          dissolveTimeline.to(revealPixels, {
-            scale: 1,
-            autoAlpha: 1,
-            duration: 1,
-            stagger: {
-              each: 0.015,
-              from: "random",
-            },
-            ease: "power2.out",
-          });
+            dissolveTimeline.to(revealPixels, {
+              scale: 1,
+              autoAlpha: 1,
+              duration: 1,
+              stagger: {
+                each: 0.015,
+                from: "random",
+              },
+              ease: "power2.out",
+            });
 
-          dissolveTimeline.to(dissolvePixels, {
-            scale: 0,
-            autoAlpha: 0,
-            duration: 1,
-            stagger: {
-              each: 0.015,
-              from: "random",
-            },
-            ease: "power2.in",
-          });
+            dissolveTimeline.to(dissolvePixels, {
+              scale: 0,
+              autoAlpha: 0,
+              duration: 1,
+              stagger: {
+                each: 0.015,
+                from: "random",
+              },
+              ease: "power2.in",
+            });
+          }
         }
+
         if (aboutSection) {
           const aboutTeamImages = gsap.utils.toArray<HTMLElement>(
             aboutSection.querySelectorAll(".about-team-image")
