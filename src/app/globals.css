@@ -8,8 +8,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-dm-sans);
+  --font-black-ops: var(--font-black-ops-one);
+  --font-suisse: var(--font-suisse);
+  --font-ivyora: var(--font-ivyora);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +24,66 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), sans-serif;
+}
+
+.voice-bar {
+  display: block;
+  width: 2px;
+  min-height: 3px;
+  border-radius: 999px;
+  background-color: #fff;
+  transform: scaleY(0.35);
+  transform-origin: center;
+  animation: voice-wave 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes voice-wave {
+  0% {
+    transform: scaleY(0.25);
+  }
+
+  50% {
+    transform: scaleY(1);
+  }
+
+  100% {
+    transform: scaleY(0.4);
+  }
+}
+
+::selection {
+  background: #555;
+  color: #FFF;
+}
+
+::-moz-selection {
+  background: #555;
+  color: #FFF;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+}
+
+::-webkit-scrollbar-track {
+  background: #777;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body,
+  a,
+  button {
+    cursor: none !important;
+  }
+
+  input,
+  textarea,
+  [contenteditable="true"] {
+    cursor: text !important;
+  }
 }
