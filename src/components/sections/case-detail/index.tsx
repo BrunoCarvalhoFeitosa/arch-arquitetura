@@ -490,7 +490,7 @@ const CaseDetailSection = () => {
             <div
               ref={lightboxStageRef}
               id="case-lightbox-stage"
-              className="relative z-10 w-[90vw] h-dvh max-w-7xl"
+              className="aspect-4/3 relative z-10 w-[90vw] h-dvh max-w-7xl"
             >
               {lightboxSrc && (
                 <ImageZoom zoom={180}>
@@ -500,7 +500,7 @@ const CaseDetailSection = () => {
                     src={lightboxSrc}
                     alt={lightboxAlt}
                     draggable={false}
-                    className="w-full h-full object-contain select-none"
+                    className="w-full h-full object-cover md:object-contain select-none"
                   />
                 </ImageZoom>
               )}
