@@ -265,23 +265,23 @@ const CaseDetailSection = () => {
           }}
         >
           <div className="relative lg:py-8 grid xl:grid-cols-12 h-full">
-            <div className="relative z-10 pt-20 md:pb-4 lg:pb-10 px-4 md:col-span-4 h-full flex flex-col justify-between gap-5 lg:gap-0">
+            <div className="relative z-10 pt-20 md:pb-4 lg:pb-10 px-4 md:col-span-4 h-full flex flex-col justify-between gap-0 md:gap-5 lg:gap-0">
               <div className="w-full">
-                <div className="font-suisse text-4xl xl:text-5xl text-white">
+                <div className="font-suisse text-2xl md:text-4xl xl:text-5xl text-white">
                   01. Design
                 </div>
               </div>
               <div className="flex flex-col">
                 <div className="flex items-start gap-4">
                   <div className="group relative">
-                    <div className="size-20 rounded-full bg-zinc-700 overflow-hidden">
+                    <div className="size-16 md:size-20 rounded-full bg-zinc-700 overflow-hidden">
                       <img
                         src="/images/home/case/image-people.jpg"
                         alt="Co-founder da Arch, Bruno Carvalho"
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125"
                       />
                     </div>
-                    <div className="absolute -bottom-2 left-12 z-10">
+                    <div className="absolute bottom-0 -right-3 md:-bottom-2 md:left-12 z-10">
                       <audio
                         ref={audioRef}
                         preload="auto"
@@ -305,7 +305,7 @@ const CaseDetailSection = () => {
                       </audio>
                       <div
                         className={cn(
-                          "relative flex items-center justify-start h-10 p-[3px]",
+                          "relative flex items-center justify-center h-10 p-1",
                           "border-[1.5px] border-zinc-700 bg-black rounded-full overflow-hidden",
                           "transition-[width] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]",
                           isPlayingAudio ? "w-48" : "w-10"
@@ -357,7 +357,7 @@ const CaseDetailSection = () => {
                     </div>
                   </div>
                   <div className="flex flex-col">
-                    <span className="font-suisse text-xl tracking-tighter">
+                    <span className="font-suisse text-lg md:text-xl tracking-tighter text-white">
                       Bruno Carvalho
                     </span>
                     <span className="font-suisse text-xs text-zinc-600">
@@ -366,7 +366,7 @@ const CaseDetailSection = () => {
                   </div>
                 </div>
                 <div className="mt-4">
-                  <p className="text-sm text-balance text-white">
+                  <p className="text-xs md:text-sm text-balance text-white">
                     Da concepção ao resultado final, um projeto de
                     arquitetura complexo, porque reuniu grandes
                     expectativas por parte do cliente, fizemos algo
@@ -399,8 +399,8 @@ const CaseDetailSection = () => {
               </div>
             </div>
             <div className="relative z-10 md:pt-3 lg:pt-0 md:pb-10 px-4 lg:px-6 md:col-span-4">
-              <div className="mb-5 lg:mb-10">
-                <p className="text-sm lg:text-xl tracking-tighter md:leading-7 text-balance text-white">
+              <div className="hidden md:block mb-5 lg:mb-10">
+                <p className="text-xs md:text-sm lg:text-xl tracking-tighter md:leading-7 text-balance text-white">
                   <span className="px-1.5 bg-[#444]">
                     Complexidade
                   </span>{" "}
@@ -417,7 +417,7 @@ const CaseDetailSection = () => {
                   </span>.
                 </p>
               </div>
-              <div className="flex flex-col gap-5">
+              <div className="flex flex-col gap-3 md:gap-5">
                 <div className="flex flex-col">
                   <h3 className="font-suisse text-sm text-white">
                     02. Orçamento final
@@ -450,7 +450,7 @@ const CaseDetailSection = () => {
                     980 m<sup>2</sup>.
                   </p>
                 </div>
-                <div className="flex flex-col">
+                <div className="hidden md:flex flex-col">
                   <h3 className="font-suisse text-sm text-white">
                     06. Área construída
                   </h3>

@@ -216,19 +216,19 @@ const aboutTeam = [
 
 const faqItems = [
   {
-    question: "Como funciona o processo de desenvolvimento do projeto?",
+    question: "Como funciona o processo de desenvolvimento?",
     answer: "Nosso trabalho começa com uma imersão nas necessidades, expectativas e estilo de vida do cliente. A partir disso, desenvolvemos o conceito arquitetônico, os projetos técnicos, a escolha dos materiais e todos os detalhes necessários para transformar a ideia em um imóvel completo, funcional e personalizado.",
   },
   {
-    question: "A empresa também é responsável pela execução da obra?",
+    question: "A empresa se responsabiliza pela execução da obra?",
     answer: "Sim. Além de desenvolver o projeto arquitetônico, acompanhamos e coordenamos o desenvolvimento do imóvel, integrando as diferentes etapas da execução. Isso permite manter a coerência entre o conceito original, a qualidade construtiva e o resultado final.",
   },
   {
-    question: "Vocês cuidam da compra e escolha de todos os móveis?",
+    question: "Vocês cuidam da mobília do imóvel?",
     answer: "Sim. Realizamos a curadoria, especificação e aquisição do mobiliário, iluminação, objetos decorativos e demais elementos que compõem os ambientes. Selecionamos cada peça considerando estética, funcionalidade, qualidade e harmonia com a arquitetura desenvolvida.",
   },
   {
-    question: "É possível contratar o serviço completo, do projeto à entrega?",
+    question: "É possível contratá-los do projeto à entrega?",
     answer: "Sim. Nossa proposta é oferecer uma solução integrada, centralizando arquitetura, desenvolvimento do imóvel, execução e composição dos ambientes. Assim, o cliente tem um único parceiro responsável por conduzir todas as etapas, desde a primeira ideia até a entrega do espaço pronto para ser vivido.",
   },
   {

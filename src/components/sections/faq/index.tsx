@@ -74,7 +74,7 @@ const FaqSection = () => {
   return (
     <section
       id="faq-section"
-      className="relative py-28 md:py-40 xl:py-5 2xl:py-32 px-6 w-full min-h-screen bg-[#141414]"
+      className="relative py-16 md:py-40 xl:py-5 2xl:py-32 px-6 w-full min-h-screen bg-[#141414]"
     >
       <div className="mx-auto max-w-3xl">
         <div className="faq-header w-full flex flex-col justify-center">
@@ -91,10 +91,10 @@ const FaqSection = () => {
               fill="#3F3F46"
             />
           </span>
-          <h5 className="mt-4 w-fit p-1 bg-zinc-700 font-suisse text-4xl tracking-tighter leading-none text-white">
+          <h5 className="mt-4 w-fit p-1 bg-zinc-700 font-suisse text-xl md:text-4xl tracking-tighter leading-none text-white">
             Tudo começa com uma boa conversa.
           </h5>
-          <p className="mt-4 max-w-xl text-sm leading-6 text-zinc-400">
+          <p className="mt-4 max-w-xl text-xs md:text-sm md:leading-6 text-zinc-400">
             Da arquitetura à escolha do último detalhe, reunimos
             tudo o que você precisa saber sobre nossa forma de
             projetar, desenvolver e transformar imóveis em
@@ -118,7 +118,7 @@ const FaqSection = () => {
                   aria-controls={`faq-answer-${index}`}
                   className="relative py-2.5 2xl:py-6 pr-12 text-left cursor-pointer"
                 >
-                  <h6 className="font-suisse text-xl tracking-tighter text-white">
+                  <h6 className="font-suisse text-xs md:text-xl tracking-tighter text-white">
                     {item.question}
                   </h6>
                   <span className="absolute top-1/2 -translate-y-1/2 right-4">
