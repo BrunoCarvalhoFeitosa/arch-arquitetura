@@ -281,7 +281,7 @@ const CaseDetailSection = () => {
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125"
                       />
                     </div>
-                    <div className="absolute bottom-0 -right-3 md:-bottom-2 md:left-12 z-10">
+                    <div className="absolute -bottom-1 left-9 md:-bottom-2 md:left-12 z-10">
                       <audio
                         ref={audioRef}
                         preload="auto"
